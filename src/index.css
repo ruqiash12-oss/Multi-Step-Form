@@ -1,0 +1,12 @@
+@import url('https://googleapis.com');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Ubuntu', sans-serif;
+}
+
+/* تطبيق الخط تلقائياً على جسم الصفحة بالكامل */
+body {
+  font-family: var(--font-sans);
+}
